@@ -2,33 +2,25 @@
 
 ## Overview
 
-This repository presents an advanced, collaborative agent-based system for stock portfolio recommendation. By integrating Deep Q-Networks (DQN), Bi-directional LSTM with Self-Attention, and multi-agent reinforcement learning, the system delivers personalized, risk-aware portfolio suggestions tailored to diverse investor profiles. The approach outperforms traditional models in both risk-adjusted returns and adaptability to market dynamics.
-
-
+This repository presents an, collaborative agent-based system for stock portfolio recommendation. By integrating Deep Q-Networks (DQN), Bi-directional LSTM with Self-Attention, and multi-agent reinforcement learning, the system delivers personalized, risk-aware portfolio suggestions tailored to diverse investor profiles.
 
 ## Table of Contents
 
-- [Key Features](#key-features)
+- [Contributions](#contributions)
 - [System Architecture](#system-architecture)
 - [Data Pipeline](#data-pipeline)
 - [Deep Learning Prediction](#deep-learning-prediction)
 - [Collaborative Agent Model](#collaborative-agent-model)
 - [Evaluation and Results](#evaluation-and-results)
-- [Getting Started](#getting-started)
 - [Authors](#authors)
-- [License](#license)
 
-
-
-## Key Features
+## Contributions
 
 - **Collaborative Multi-Agent DQN:** Each agent specializes in a specific investor profile (e.g., institutional, middle-class), with a final agent aggregating recommendations.
 - **Bi-LSTM with Self-Attention:** Captures complex temporal and latent patterns in stock data for accurate forecasting.
 - **Risk-Aware Portfolio Construction:** Customizes portfolios using metrics like Sharpe Ratio, Beta, and Cumulative Returns.
 - **Dynamic Learning:** Agents adapt to evolving market trends and investor needs.
 - **Real-World Data:** Utilizes 13 years of NSE stock data for robust model training and evaluation.
-
-
 
 ## System Architecture
 
@@ -40,15 +32,11 @@ This repository presents an advanced, collaborative agent-based system for stock
 - **Final Agent:** Aggregates sub-agent outputs to recommend an optimal portfolio.
 - **Reinforcement Learning Environment:** Simulates market dynamics and investor behavior, enabling agents to learn and adapt.
 
-
-
 ## Data Pipeline
 
 - **Data Source:** 13 years of historical stock data from the National Stock Exchange (NSE) via yfinance.
 - **Features:** Open, Close, High, Low, Volume.
 - **Preprocessing:** Min-max scaling and log transformation to normalize features and stabilize variance.
-
-
 
 ## Deep Learning Prediction
 
@@ -59,8 +47,6 @@ This repository presents an advanced, collaborative agent-based system for stock
 - **Bi-LSTM:** Processes input sequences in both forward and backward directions to capture comprehensive trends.
 - **Self-Attention:** Focuses on important time steps and features, enhancing prediction during volatile periods.
 - **Output:** 3-year stock price forecasts used for portfolio construction.
-
-
 
 ## Collaborative Agent Model
 
@@ -98,10 +84,3 @@ This repository presents an advanced, collaborative agent-based system for stock
 - Sri Sethu Madhavan S (Department of CSE, Srinivasa Ramanujan Centre, SASTRA Deemed University, India)
 - Harshavardhan M V (Department of CSE, Srinivasa Ramanujan Centre, SASTRA Deemed University, India)
 - Bhuvaneswari Swaminathan (Department of CSE, Srinivasa Ramanujan Centre, SASTRA Deemed University, India) 
-
-
-*Keywords: Reinforcement Learning, Deep Q-Network, Bi-LSTM, Attention Mechanism, Stock Market, Portfolio Recommendation, Multi-Agent Systems*
-
-
-
-
